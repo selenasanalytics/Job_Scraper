@@ -1,12 +1,14 @@
 # 🔥 LinkedIn — Environmental / Toxicology Roles
-*Last updated: 2026-11-28 09:19 UTC*
+*Last updated: 2026-11-29 00:28 UTC*
 
 **2 new role(s)** since last run · 2 total in last 1h
 
-### [Air Quality Technical Lead](https://www.linkedin.com/jobs/view/4487312504/) — GHD
-- 📍 **Location:** Houston, TX
-- 🕒 **Posted:** 2026-11-28
+### [Hazardous Materials Packaging Specialist](https://www.linkedin.com/jobs/view/4495390584/) — Crosslinked
+- 📍 **Location:** Pueblo, CO
+- 💰 **Salary:** $80k – $115k
+- 🕒 **Posted:** 2026-11-29
 
-### [Environmental Compliance Manager](https://www.linkedin.com/jobs/view/4488186135/) — H-E-B
-- 📍 **Location:** San Antonio, TX
+### [Remediation Lead,](https://www.linkedin.com/jobs/view/4496043645/) — Baxter International Inc.
+- 📍 **Location:** Round Lake, IL
+- 💰 **Salary:** $112,000 - $154,000 annually
 - 🕒 **Posted:** 2026-11-28
